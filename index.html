@@ -3,54 +3,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meu App Matemática</title>
+
+<title>Mundo da Celine</title>
 
 <style>
 
-body{
+*{
     margin:0;
-    background:#ff69b4;
-    font-family:Arial;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f1f3f4;
+}
+
+/* TOPO */
+
+.topo{
+    background:#ffffff;
+    padding:15px;
     display:flex;
-    justify-content:center;
     align-items:center;
-    height:100vh;
+    gap:15px;
+    border-bottom:1px solid #ddd;
 }
 
-.card{
-    background:white;
-    width:350px;
-    padding:30px;
-    border-radius:25px;
-    text-align:center;
-    box-shadow:0 0 20px rgba(0,0,0,0.2);
+.logo{
+    width:85px;
+    height:85px;
+    border-radius:22px;
+    object-fit:cover;
 }
 
-h1{
-    color:#ff1493;
+.app-info h1{
+    font-size:24px;
+    color:#222;
 }
 
-p{
-    color:#444;
+.app-info p{
+    color:#666;
+    margin-top:5px;
+    font-size:15px;
+}
+
+/* BOTÃO */
+
+.area-download{
+    padding:20px;
 }
 
 .botao{
-    display:inline-block;
-    margin-top:20px;
-    background:#28a745;
+    display:block;
+    width:100%;
+    background:#00c853;
     color:white;
-    padding:15px 30px;
+    text-align:center;
+    padding:16px;
+    border-radius:14px;
     text-decoration:none;
-    border-radius:12px;
-    font-size:20px;
+    font-size:21px;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
 }
 
 .botao:hover{
-    opacity:0.9;
+    opacity:0.95;
 }
 
-img{
-    width:120px;
+/* PRINTS */
+
+.prints{
+    display:flex;
+    gap:12px;
+    overflow-x:auto;
+    padding:20px;
+}
+
+.prints img{
+    width:190px;
+    border-radius:22px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* SOBRE */
+
+.sobre{
+    background:white;
+    margin:15px;
+    padding:22px;
+    border-radius:22px;
+}
+
+.sobre h2{
+    margin-bottom:12px;
+    color:#222;
+}
+
+.sobre p{
+    color:#555;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* INFO */
+
+.info{
+    background:white;
+    margin:15px;
+    padding:22px;
+    border-radius:22px;
+}
+
+.info-item{
+    margin-bottom:18px;
+}
+
+.info-item strong{
+    display:block;
+    color:#222;
+    margin-bottom:5px;
+}
+
+.info-item span{
+    color:#666;
+}
+
+/* RODAPÉ */
+
+.rodape{
+    text-align:center;
+    padding:25px;
+    color:#777;
+    font-size:14px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:600px){
+
+    .topo{
+        align-items:flex-start;
+    }
+
+    .logo{
+        width:75px;
+        height:75px;
+    }
+
+    .app-info h1{
+        font-size:22px;
+    }
+
 }
 
 </style>
@@ -58,21 +163,84 @@ img{
 
 <body>
 
-<div class="card">
+<!-- TOPO -->
 
-<img src="https://cdn-icons-png.flaticon.com/512/2919/2919592.png">
+<div class="topo">
 
-<h1>Meu App Matemática</h1>
+<img class="logo"
+src="https://cdn-icons-png.flaticon.com/512/2919/2919592.png">
 
-<p>
-Aprenda matemática de forma divertida!
-</p>
+<div class="app-info">
+
+<h1>Mundo da Celine</h1>
+
+<p>Jogo educativo infantil</p>
+
+</div>
+
+</div>
+
+<!-- BOTÃO -->
+
+<div class="area-download">
 
 <a class="botao"
 href="https://github.com/Adonias864/meu-app-matematica/releases/download/v1.0/Jogo.Mundo.da.celine.apk">
-Baixar App
+Instalar App
 </a>
 
+</div>
+
+<!-- PRINTS -->
+
+<div class="prints">
+
+<img src="https://picsum.photos/300/600?1">
+
+<img src="https://picsum.photos/300/600?2">
+
+<img src="https://picsum.photos/300/600?3">
+
+</div>
+
+<!-- SOBRE -->
+
+<div class="sobre">
+
+<h2>Sobre este jogo</h2>
+
+<p>
+Mundo da Celine é um jogo educativo infantil criado para ensinar matemática de forma divertida, leve e interativa. 
+Ideal para crianças aprenderem brincando através de desafios e atividades coloridas.
+</p>
+
+</div>
+
+<!-- INFO -->
+
+<div class="info">
+
+<div class="info-item">
+<strong>Versão</strong>
+<span>1.0</span>
+</div>
+
+<div class="info-item">
+<strong>Categoria</strong>
+<span>Educação</span>
+</div>
+
+<div class="info-item">
+<strong>Compatibilidade</strong>
+<span>Android</span>
+</div>
+
+</div>
+
+<!-- RODAPÉ -->
+
+<div class="rodape">
+© Mundo da Celine
 </div>
 
 </body>
